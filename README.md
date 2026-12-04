@@ -274,7 +274,7 @@ Swagger UI：<http://localhost:8080/swagger-ui.html>
 
 ### 一键打开前端（Windows）
 
-无需打开 VS Code，双击项目根目录的 [打开TaskFlow平台.cmd](打开TaskFlow平台.cmd)，或双击桌面快捷方式 **TaskFlow 企业协作平台**：
+无需打开 VS Code，双击项目根目录的 [TaskFlow.cmd](TaskFlow.cmd)，或双击桌面快捷方式 **TaskFlow 企业协作平台**：
 
 - 自动检查并启动本地前端服务（`http://127.0.0.1:4173`）
 - 如前端源码有更新，会先自动重新构建
