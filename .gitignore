@@ -1,0 +1,31 @@
+# ---- Local tooling ----
+.tools/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ---- Environment secrets ----
+.env
+.env.local
+!.env.example
+
+# ---- Backend ----
+backend/target/
+backend/data/
+backend/logs/
+*.log
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.tmp/
+frontend/*.tsbuildinfo
+
+# ---- Runtime data ----
+data/
+mysql-data/
+redis-data/
+uploads/

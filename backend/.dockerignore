@@ -1,0 +1,7 @@
+target/
+data/
+logs/
+.tools/
+.idea/
+*.iml
+*.log
